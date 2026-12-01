@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import LineaOndulada from "../Components/GeometryComp/LineaOndulada";
 import Poligono from "../Components/GeometryComp/Poligono";
 import { experiences } from "../Data/ExperienceData";
-
+/**Portafolio 1/12/2026 */
 function Experience() {
   const { t } = useTranslation();
   const visibleExperiences = experiences.filter(
@@ -27,6 +27,9 @@ function Experience() {
           <h2 className="mt-4 text-4xl font-bold sm:text-5xl">{t("experience")}</h2>
           <LineaOndulada color="var(--action-primary)" />
         </div>
+
+
+
         <div className="hidden shrink-0 sm:block" aria-hidden="true">
           <Poligono />
         </div>
