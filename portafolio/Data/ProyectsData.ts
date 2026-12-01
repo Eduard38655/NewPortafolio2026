@@ -5,6 +5,7 @@ import OlivoSystem from "../src/Images/OlivosSystem.png";
 import SPSsoftware from "../src/Images/SPSsoftware-CGnWAbXJ.png";
 import HuevosFerreras from "../src/Images/HuevosFerreras.webp";
 import NexoraTech from "../src/Images/NexoraTech.webp";
+import DukeErp from "../src/Images/DukeErp.png";
 
  
 type Project = {
@@ -93,5 +94,15 @@ export const Proyects: Project[] = [
     imagen: NexoraTech,
     tecnologias: ["React", "TypeScript", "Tailwind CSS"],
     demo: "https://nexoras-tech.netlify.app/#servicios",
+  },
+  {
+    nombre: "proyect-nom-8",
+    description: "proyect-dec-8",
+    imageAlt: "project-image-alt-8",
+    imagen: DukeErp,
+    tecnologias: [".NET", "TypeScript", "SQL Server"],
+    featured: true,
+    demo: "https://dainty-daffodil-b9d62e.netlify.app/dashboard",
+    demoUser: "example@gmail.com",
   },
 ];
