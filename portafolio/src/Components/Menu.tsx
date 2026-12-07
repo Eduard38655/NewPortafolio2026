@@ -116,7 +116,7 @@ function HeaderMenu() {
             </button>
 
             {showPalette && (
-              <div className="absolute right-0 top-full z-50 mt-2 flex w-64 max-w-[calc(100vw-2rem)] flex-col gap-1 rounded-2xl border-2 bg-surface-header p-3 shadow-lg">
+              <div className="absolute left-0 right-auto top-full z-50 mt-2 flex w-64 max-w-[calc(100vw-2rem)] flex-col gap-1 rounded-2xl border-2 bg-surface-header p-3 shadow-lg md:left-auto md:right-0">
                 <span className="p-1 text-sm font-medium">{t("color_palette")}</span>
                 {Palette.map((item) => (
                   <button
