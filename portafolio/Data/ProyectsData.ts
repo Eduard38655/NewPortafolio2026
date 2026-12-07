@@ -29,7 +29,7 @@ export const Proyects: Project[] = [
     imagen: SPSsoftware,
     tecnologias: ["React", "CSS"],
     link: "https://github.com/Eduard38655/SPS-software",
-    demo: "https://eduard38655.github.io/SPS-software/",
+    demo: "https://spsdom.net/",
   },
   {
     nombre: "proyect-nom-2",
@@ -75,7 +75,7 @@ export const Proyects: Project[] = [
     ],
     featured: true,
     link: "https://github.com/Eduard38655/lavanderiaOlivos",
-    demo: "https://loquacious-faun-db9a53.netlify.app/dashboard",
+    demo: "https://lavanderia-clean.netlify.app/",
     demoUser: "example@example.come",
     youtube: "https://youtu.be/4Aq2ZnmdBy0",
   },
@@ -102,7 +102,7 @@ export const Proyects: Project[] = [
     imagen: DukeErp,
     tecnologias: [".NET", "TypeScript", "SQL Server"],
     featured: true,
-    demo: "https://dainty-daffodil-b9d62e.netlify.app/dashboard",
+    demo: "https://dainty-daffodil-b9d62e.netlify.app",
     demoUser: "example@gmail.com",
   },
 ];
