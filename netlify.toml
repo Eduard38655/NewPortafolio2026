@@ -1,6 +1,4 @@
 [build]
-  # The Vite + React app lives in the "portafolio" subdirectory
-  base = "portafolio"
-  # Install dependencies (incl. devDependencies like typescript/vite) before building
-  command = "npm install --include=dev && npm run build"
-  publish = "dist"
+  # Build the Vite app from its subdirectory and publish its generated files.
+  command = "npm --prefix portafolio ci --include=dev && npm --prefix portafolio run build"
+  publish = "portafolio/dist"
