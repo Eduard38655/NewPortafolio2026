@@ -23,6 +23,12 @@ function App() {
 
     document.documentElement.lang = language;
     document.title = title;
+    document.querySelector('meta[name="keywords"]')?.setAttribute(
+      "content",
+      language.startsWith("en")
+        ? "Eduardo Ferreras, full-stack developer, web developer, React, TypeScript, JavaScript, C#, .NET, ASP.NET Core, Node.js, SQL Server, PostgreSQL, Dominican Republic"
+        : "Eduardo Ferreras, desarrollador full stack, desarrollador web, React, TypeScript, JavaScript, C#, .NET, ASP.NET Core, Node.js, SQL Server, PostgreSQL, República Dominicana",
+    );
     document.querySelector('meta[property="og:locale"]')?.setAttribute(
       "content",
       language.startsWith("en") ? "en_US" : "es_DO",
@@ -63,7 +69,12 @@ function App() {
           url: canonicalUrl,
           image: socialImage,
           email: "mailto:eduao154@gmail.com",
-          knowsAbout: ["React", "TypeScript", "Node.js", "PostgreSQL", "SQL Server", ".NET", "Tailwind CSS"],
+          telephone: "+1-829-916-0676",
+          homeLocation: {
+            "@type": "Place",
+            name: "Santiago de los Caballeros, Dominican Republic",
+          },
+          knowsAbout: ["React", "TypeScript", "JavaScript", "Node.js", "Express", "PostgreSQL", "SQL Server", "C#", ".NET", "ASP.NET Core", "Dapper", "Prisma", "REST APIs", "Clean Architecture"],
           sameAs: ["https://github.com/Eduard38655"],
         },
         {
